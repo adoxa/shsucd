@@ -430,10 +430,8 @@ Main:
 	mov	[_FLAGS], bp
 	sss	sp, _SP
 
-	cli
 	ld	ss, cs
 	mov	sp, top_stack
-	;sti
 
 	mov	bp, sp
 	pusha.
@@ -443,9 +441,10 @@ Main:
 	save	es,eax
 %endif
 
+	sti
 	call	Main2F
-
 	cli
+
 	incb	[BP_(Active)]		; none of the below affects the flags
 
 	; restore registers and switch back to caller's stack
@@ -469,7 +468,6 @@ Main:
 	decb	[ChainFlag]
 cexit:
 	pop	ds
-	;sti
 	js	Chain
 	iret
 
