@@ -1,9 +1,9 @@
 
 				  SHSUCD Suite
 
-			 Copyright 2005-2022 Jason Hood
+			 Copyright 2005-2026 Jason Hood
 
-			     Freeware.	Version 3-7
+			     Freeware.	Release 3-8
 
 		     Derived from SHSUCD 1.4b by John McCoy
 
@@ -24,7 +24,7 @@
 
     The following programs are included in the suite:
 
-	SHSUCDX  v3.09	Provides access to the CD-ROM as a drive (MSCDEX)
+	SHSUCDX  v3.10	Provides access to the CD-ROM as a drive (MSCDEX)
 	SHSUCDHD v3.01	Simulates a CD-ROM using an image file
 	SHSUCDRD v1.00	Simulates a CD-ROM using an image file in memory
 	SHSUDVHD v1.00	Simulates a DVD-ROM using multiple image files
@@ -224,8 +224,8 @@
     =======
 
     mailto:jadoxa@yahoo.com.au
-    http://shsucdx.adoxa.vze.com/
+    http://adoxa.altervista.com/shsucdx/
 
 
     ==============================
-    Jason Hood, 2 September, 2022.
+    Jason Hood, 13 December, 2026.

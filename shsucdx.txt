@@ -1,9 +1,9 @@
 
 				    SHSUCDX
 
-			 Copyright 2006-2022 Jason Hood
+			 Copyright 2006-2026 Jason Hood
 
-			    Freeware.  Version 3.09
+			    Freeware.  Version 3.10
 
 			Derived from v1.4b by John McCoy
 
@@ -293,6 +293,10 @@
 
     Legend: + added, - bug-fixed, * changed.
 
+    v3.10 - 13 December, 2026:
+    - properly fix Associated Files (skipped some normal entries)
+    - enable interrupts
+
     v3.09 - 2 September, 2022:
     - ignore Associated Files (needed for "Warcraft II: Beyond the Dark Portal
       Expansion Set", probably other Macintosh discs)
@@ -346,4 +350,4 @@
 
 
     ==============================
-    Jason Hood, 2 September, 2022.
+    Jason Hood, 13 December, 2026.
